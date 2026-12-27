@@ -1,0 +1,5 @@
+{"name": "Night shift", "length": 110, "cannons": 0, "dark": true, "items": [
+ {"kind": "light", "x": 0, "y": 14}, {"kind": "light", "x": 0, "y": 22}, {"kind": "glue", "x": -1.5, "y": 27}, {"kind": "glue", "x": 1.5, "y": 27},
+ {"kind": "light", "x": 0, "y": 33}, {"kind": "blink", "x": 0, "y": 39}, {"kind": "light", "x": 0, "y": 45}, {"kind": "checkpoint", "x": 0, "y": 52},
+ {"kind": "hatch", "x": -2, "y": 58}, {"kind": "hatch", "x": 2, "y": 58}, {"kind": "light", "x": 0, "y": 64}, {"kind": "light", "x": 0, "y": 71},
+ {"kind": "bad_plate", "x": 0, "y": 78}, {"kind": "moving_gate", "x": 0, "y": 85}, {"kind": "light", "x": 0, "y": 92}, {"kind": "light", "x": 0, "y": 99}]}

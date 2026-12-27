@@ -1,0 +1,4 @@
+{"name": "First steps", "length": 70, "cannons": 0.5, "dark": false, "items": [
+ {"kind": "bottom", "x": 0, "y": 12}, {"kind": "good_plate", "x": -2, "y": 19}, {"kind": "gate", "x": 1.5, "y": 26},
+ {"kind": "glue", "x": 0, "y": 32}, {"kind": "ball", "x": -2.25, "y": 32}, {"kind": "checkpoint", "x": 0, "y": 38},
+ {"kind": "hatch", "x": 0, "y": 45}, {"kind": "top", "x": 0, "y": 52}, {"kind": "moving_gate", "x": 0, "y": 61}]}
